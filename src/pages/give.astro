@@ -1,13 +1,18 @@
 ---
 import Base from '../layouts/Base.astro';
-import Donorbox from '../components/Donorbox.astro';
+import Givebutter from '../components/Givebutter.astro';
 import Photo from '../components/Photo.astro';
 
-// Set this to your Donorbox campaign slug once the account is approved.
-// Example: 'resolute-ambitions-general-fund'
-const DONORBOX_SLUG: string | undefined = undefined;
+// Account ID: the acct value in Givebutter's script. Campaign code: the campaign's six-character code.
+// The form appears once both are set.
+const GIVEBUTTER_ACCOUNT_ID: string | undefined = 'rpvaBE4E78Fro8jS';
+const GIVEBUTTER_CAMPAIGN: string | undefined = '1PVY7V';
+const givingReady = Boolean(GIVEBUTTER_ACCOUNT_ID && GIVEBUTTER_CAMPAIGN);
 ---
 <Base color="red" title="Give" description="Every scholarship dollar goes straight to the school. Support scholarships for future U.S. military officers.">
+  {givingReady && (
+    <script is:inline slot="head" async src={`https://widgets.givebutter.com/latest.umd.cjs?acct=${GIVEBUTTER_ACCOUNT_ID}&p=other`}></script>
+  )}
   <section class="page-hero">
     <div class="container">
       <h1>Every scholarship dollar goes straight to the school.</h1>
@@ -34,8 +39,8 @@ const DONORBOX_SLUG: string | undefined = undefined;
           <p><strong>Tax-deductible.</strong> The IRS recognized Resolute Ambitions as tax-exempt under section 501(c)(3) on October 1, 2026. Gifts are tax-deductible to the extent allowed by law. Please consult your tax advisor for guidance specific to your situation.</p>
         </div>
       </div>
-      <aside class="donate-embed">
-        <Donorbox campaignSlug={DONORBOX_SLUG} />
+      <aside class:list={['donate-embed', givingReady && 'donate-embed-live']}>
+        <Givebutter campaign={givingReady ? GIVEBUTTER_CAMPAIGN : undefined} />
       </aside>
     </div>
   </section>
@@ -50,6 +55,44 @@ const DONORBOX_SLUG: string | undefined = undefined;
     </div>
   </section>
 
+  <section class="section section-alt" id="company-giving">
+    <div class="container">
+      <div class="section-head">
+        <h2>Give through your company</h2>
+        <p>
+          Many employers let you donate from your paycheck or by card, and many match what you give. They usually run it through a workplace giving platform such as Benevity or Blackbaud's YourCause.
+        </p>
+      </div>
+      <div class="cols cols-top">
+        <div>
+          <h3>How it works</h3>
+          <ol class="numbered">
+            <li><strong>Open your company's giving site.</strong> If you don't know where it is, ask HR or your community giving team.</li>
+            <li><strong>Search for “Resolute Ambitions.”</strong> We're a 501(c)(3) nonprofit, and these platforms list nonprofits largely from IRS records.</li>
+            <li><strong>Choose your gift.</strong> Give once or from each paycheck, depending on what your company offers.</li>
+            <li><strong>Ask for the match.</strong> If you already gave here, your company may still match it. Keep your receipt and submit it on the giving site.</li>
+          </ol>
+        </div>
+        <div>
+          <h3>Don't see us yet?</h3>
+          <p>
+            We were recognized as a 501(c)(3) in October 2026, and new nonprofits can take time to appear. Each company also decides which nonprofits its program includes.
+          </p>
+          <p>
+            <a href="mailto:info@resoluteambitions.com?subject=Company%20giving%20platform">Tell us your company and the platform it uses</a>, and we'll work on getting listed.
+          </p>
+          <h3 style="margin-top: 2.25rem;">We'll work with your giving team</h3>
+          <p>
+            No platform, or a program that works differently? We're glad to work directly with your company's giving team on matching gifts, sponsorships or a corporate gift, and to provide the paperwork they need.
+          </p>
+          <p>
+            <a href="mailto:info@resoluteambitions.com?subject=Corporate%20giving">Introduce us to your giving team.</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section">
     <div class="container">
       <div class="section-head">
@@ -57,9 +100,9 @@ const DONORBOX_SLUG: string | undefined = undefined;
       </div>
       <div class="cards">
         <div class="card">
-          <h3>Through your company</h3>
+          <h3>Corporate partners</h3>
           <p class="hook">“Invest in the next generation of military leaders.”</p>
-          <p>Matching gifts and corporate sponsorships multiply what you give. <a href="mailto:info@resoluteambitions.com?subject=Corporate%20giving">Introduce us to your company's giving team.</a></p>
+          <p>Run a company giving program or want to sponsor scholarships? <a href="mailto:info@resoluteambitions.com?subject=Corporate%20partnership">Talk to us directly.</a></p>
         </div>
         <div class="card">
           <h3>Foundations</h3>

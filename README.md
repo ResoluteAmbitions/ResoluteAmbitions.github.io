@@ -6,9 +6,7 @@ Marketing site for Resolute Ambitions, a scholarship nonprofit for future U.S. m
 
 - [Astro](https://astro.build) — static-site generator, zero JS by default
 - Deployed to GitHub Pages via `.github/workflows/deploy.yml`
-- Currently serves at `https://staging.resoluteambitions.com/` as a pre-launch preview. The apex `resoluteambitions.com` is intentionally **not** pointing at the site yet; email routing on the domain is intact.
-- Indexing is suppressed three ways while in staging: `public/CNAME` is the staging subdomain, `public/robots.txt` is `Disallow: /`, and `src/layouts/Base.astro` injects `<meta name="robots" content="noindex, nofollow, noarchive">` on every page.
-- To launch on the apex later: (1) set `public/CNAME` to `resoluteambitions.com`, (2) in Cloudflare, add A records for the apex (185.199.108.153, .109.153, .110.153, .111.153) — optionally AAAA and a `www` CNAME to `resoluteambitions.github.io` — proxied, (3) `gh api -X PUT repos/ResoluteAmbitions/ResoluteAmbitions.github.io/pages -f cname=resoluteambitions.com`, (4) update `site:` in `astro.config.mjs`, `siteUrl` in `src/layouts/Base.astro`, and the sitemap URL in `public/robots.txt` to `resoluteambitions.com`, (5) remove the `<meta name="robots" ...>` line and switch `robots.txt` back to `Allow: /`. (Note: the staging subdomain will stop working since GH Pages allows one custom domain per repo.)
+- Serves at `https://resoluteambitions.com/`; `www` redirects to it. The domain is set in the repository's Pages settings, `public/CNAME`, `astro.config.mjs` and `src/layouts/Base.astro`.
 
 ## Develop
 
@@ -21,24 +19,17 @@ npm run preview  # serve built site locally
 
 ## Donations
 
-Donations are wired through a [Donorbox](https://donorbox.org) embed in `src/components/Donorbox.astro`, rendered on `/give`.
+Donations use a [Givebutter](https://givebutter.com) form widget in `src/components/Givebutter.astro`, rendered on `/give`.
 
-To activate live donations:
-
-1. Complete entity incorporation and obtain an EIN.
-2. Create a Donorbox account, verify the EIN, and create a campaign.
-3. Set the campaign slug in `src/pages/give.astro` (`DONORBOX_SLUG`).
-4. 501(c)(3) was approved October 1, 2026; the tax-deductibility note is in `src/pages/give.astro` and `src/pages/our-story.astro`.
-
-Until a campaign slug is set, the Give page renders a "coming soon" placeholder.
+To activate it, publish the campaign in Givebutter, and set `GIVEBUTTER_ACCOUNT_ID` (the `acct` value in the embed script) and `GIVEBUTTER_CAMPAIGN` (the campaign's six-character code) in `src/pages/give.astro`. Until both are set, the Give page says online giving opens soon.
 
 ## Structure
 
 ```
 src/
-  components/   # Header, Footer, Donorbox
+  components/   # Header, Footer, Givebutter
   layouts/      # Base layout (head, header, footer wrapper)
-  pages/        # index, our-story, how-it-works, apply, give, for-schools-and-units, newsletter, contact
+  pages/        # index, our-story, how-it-works, apply, give, contact
   styles/       # global.css
 public/         # CNAME, favicon, robots.txt — copied as-is to /
 .github/workflows/deploy.yml   # GH Pages deploy on push to main

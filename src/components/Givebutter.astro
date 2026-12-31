@@ -1,0 +1,17 @@
+---
+// Givebutter donation form. Shows an "opens soon" panel until a campaign code is set.
+// The matching library script is loaded in the page head by give.astro.
+export interface Props {
+  campaign?: string;
+}
+const { campaign } = Astro.props;
+---
+{campaign ? (
+  <givebutter-giving-form campaign={campaign}></givebutter-giving-form>
+) : (
+  <div class="donate-embed-placeholder">
+    <strong>Online giving opens soon</strong>
+    <p>Online gifts will be accepted here once our giving account is set up.</p>
+    <p style="margin-bottom: 0;"><a href="mailto:info@resoluteambitions.com">Email us</a> to be notified when donations open.</p>
+  </div>
+)}
