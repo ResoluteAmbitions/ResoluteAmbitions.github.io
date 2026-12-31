@@ -1,8 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
+import EmailSignup from '../components/EmailSignup.astro';
+import GivebutterScript from '../components/GivebutterScript.astro';
 import Photo from '../components/Photo.astro';
 ---
 <Base title="Home" color="navy">
+  <GivebutterScript slot="head" />
   {/* Hero photo: add style="--photo: url('/photos/hero.jpg')" to the section. */}
   <section class="hero hero-gold">
     <div class="container">
@@ -129,4 +132,5 @@ import Photo from '../components/Photo.astro';
     </div>
   </section>
 
+  <EmailSignup />
 </Base>

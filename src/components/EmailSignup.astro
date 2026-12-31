@@ -1,0 +1,28 @@
+---
+// Email signup form. Signups land in Givebutter > Contacts. The button's text and color are set
+// in Givebutter (Settings > Developers > Widgets). Needs GivebutterScript on the page.
+---
+<section class="section section-alt" id="updates">
+  <div class="container signup">
+    <div>
+      <h2>Stay in touch</h2>
+      <p>Get email updates from Resolute Ambitions.</p>
+    </div>
+    <givebutter-widget id="pdVk34"></givebutter-widget>
+  </div>
+</section>
+<script is:inline>
+  // Givebutter caps its form at 420px and repeats the heading. Let the form fill its column
+  // and hide its heading. If this ever stops matching, the form just shows at its default size.
+  customElements.whenDefined('givebutter-signup-form').then(() => {
+    const css = new CSSStyleSheet();
+    css.replaceSync('[class*="max-w-"] { max-width: none !important; } h1, h1 + p { display: none !important; } .p-6 { padding-top: 0.25rem !important; }');
+    let tries = 0;
+    const timer = setInterval(() => {
+      const root = document.querySelector('#updates givebutter-widget')?.shadowRoot
+        ?.querySelector('givebutter-signup-form')?.shadowRoot;
+      if (root) root.adoptedStyleSheets = [...root.adoptedStyleSheets, css];
+      if (root || ++tries > 100) clearInterval(timer);
+    }, 100);
+  });
+</script>

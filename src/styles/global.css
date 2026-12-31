@@ -317,3 +317,11 @@ ol.numbered strong { color: var(--navy); }
   .actions { flex-direction: column; align-items: stretch; }
   .actions .btn { text-align: center; }
 }
+
+/* Email signup form */
+/* 608px: the widest Givebutter lets its fields go (560px), plus the card's padding */
+.signup { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 608px); gap: 4rem; align-items: center; }
+.signup > div > :last-child { margin-bottom: 0; }
+.signup > div p { font-size: 1.125rem; color: var(--slate); }
+.signup givebutter-widget { display: block; min-width: 0; }
+@media (max-width: 900px) { .signup { grid-template-columns: minmax(0, 1fr); gap: 2rem; max-width: calc(608px + 3rem); } }

@@ -1,8 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
+import EmailSignup from '../components/EmailSignup.astro';
+import GivebutterScript from '../components/GivebutterScript.astro';
 import Photo from '../components/Photo.astro';
 ---
 <Base title="Our Story" description="The story behind Resolute Ambitions and why it was founded.">
+  <GivebutterScript slot="head" />
   <section class="page-hero">
     <div class="container cols">
       <div>
@@ -56,4 +59,6 @@ import Photo from '../components/Photo.astro';
   </section>
 
   {/* TODO(content): Cam Lewis's story goes here, same layout as Chris's. */}
+
+  <EmailSignup />
 </Base>
