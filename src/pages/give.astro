@@ -3,10 +3,11 @@ import Base from '../layouts/Base.astro';
 import Givebutter from '../components/Givebutter.astro';
 import Photo from '../components/Photo.astro';
 
-// Both come from the Givebutter dashboard's embed code. The form appears once both are set.
+// Account ID: the acct value in Givebutter's script. Campaign code: the campaign's six-character code.
+// The form appears once both are set.
 const GIVEBUTTER_ACCOUNT_ID: string | undefined = 'rpvaBE4E78Fro8jS';
-const GIVEBUTTER_WIDGET_ID: string | undefined = undefined;
-const givingReady = Boolean(GIVEBUTTER_ACCOUNT_ID && GIVEBUTTER_WIDGET_ID);
+const GIVEBUTTER_CAMPAIGN: string | undefined = '1PVY7V';
+const givingReady = Boolean(GIVEBUTTER_ACCOUNT_ID && GIVEBUTTER_CAMPAIGN);
 ---
 <Base color="red" title="Give" description="Every scholarship dollar goes straight to the school. Support scholarships for future U.S. military officers.">
   {givingReady && (
@@ -38,8 +39,8 @@ const givingReady = Boolean(GIVEBUTTER_ACCOUNT_ID && GIVEBUTTER_WIDGET_ID);
           <p><strong>Tax-deductible.</strong> The IRS recognized Resolute Ambitions as tax-exempt under section 501(c)(3) on October 1, 2026. Gifts are tax-deductible to the extent allowed by law. Please consult your tax advisor for guidance specific to your situation.</p>
         </div>
       </div>
-      <aside class="donate-embed">
-        <Givebutter widgetId={givingReady ? GIVEBUTTER_WIDGET_ID : undefined} />
+      <aside class:list={['donate-embed', givingReady && 'donate-embed-live']}>
+        <Givebutter campaign={givingReady ? GIVEBUTTER_CAMPAIGN : undefined} />
       </aside>
     </div>
   </section>

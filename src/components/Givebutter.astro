@@ -1,13 +1,13 @@
 ---
-// Givebutter donation form. Shows an "opens soon" panel until a widget ID is set.
+// Givebutter donation form. Shows an "opens soon" panel until a campaign code is set.
 // The matching library script is loaded in the page head by give.astro.
 export interface Props {
-  widgetId?: string;
+  campaign?: string;
 }
-const { widgetId } = Astro.props;
+const { campaign } = Astro.props;
 ---
-{widgetId ? (
-  <givebutter-widget id={widgetId}></givebutter-widget>
+{campaign ? (
+  <givebutter-giving-form campaign={campaign}></givebutter-giving-form>
 ) : (
   <div class="donate-embed-placeholder">
     <strong>Online giving opens soon</strong>

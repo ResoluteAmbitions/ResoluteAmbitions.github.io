@@ -23,7 +23,7 @@ npm run preview  # serve built site locally
 
 Donations use a [Givebutter](https://givebutter.com) form widget in `src/components/Givebutter.astro`, rendered on `/give`.
 
-To activate it, publish the campaign in Givebutter, copy the account ID and widget ID from its embed code, and set `GIVEBUTTER_ACCOUNT_ID` and `GIVEBUTTER_WIDGET_ID` in `src/pages/give.astro`. Until both are set, the Give page says online giving opens soon.
+To activate it, publish the campaign in Givebutter, and set `GIVEBUTTER_ACCOUNT_ID` (the `acct` value in the embed script) and `GIVEBUTTER_CAMPAIGN` (the campaign's six-character code) in `src/pages/give.astro`. Until both are set, the Give page says online giving opens soon.
 
 ## Structure
 
