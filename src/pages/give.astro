@@ -4,13 +4,13 @@ import Givebutter from '../components/Givebutter.astro';
 import Photo from '../components/Photo.astro';
 
 // Both come from the Givebutter dashboard's embed code. The form appears once both are set.
-const GIVEBUTTER_ACCOUNT_ID: string | undefined = undefined;
+const GIVEBUTTER_ACCOUNT_ID: string | undefined = 'rpvaBE4E78Fro8jS';
 const GIVEBUTTER_WIDGET_ID: string | undefined = undefined;
 const givingReady = Boolean(GIVEBUTTER_ACCOUNT_ID && GIVEBUTTER_WIDGET_ID);
 ---
 <Base color="red" title="Give" description="Every scholarship dollar goes straight to the school. Support scholarships for future U.S. military officers.">
   {givingReady && (
-    <script is:inline slot="head" async src={`https://widgets.givebutter.com/latest.umd.cjs?acct=${GIVEBUTTER_ACCOUNT_ID}`}></script>
+    <script is:inline slot="head" async src={`https://widgets.givebutter.com/latest.umd.cjs?acct=${GIVEBUTTER_ACCOUNT_ID}&p=other`}></script>
   )}
   <section class="page-hero">
     <div class="container">
