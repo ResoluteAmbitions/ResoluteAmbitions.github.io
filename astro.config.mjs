@@ -5,7 +5,9 @@ export default defineConfig({
   trailingSlash: 'never',
   redirects: {
     '/about': '/our-story',
-    '/programs': '/how-it-works',
+    '/programs': '/',
+    // How It Works is hidden for now (src/pages/_how-it-works.astro).
+    '/how-it-works': '/',
     '/donate': '/give',
   },
   build: {

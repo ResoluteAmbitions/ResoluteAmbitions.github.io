@@ -29,7 +29,7 @@ To activate it, publish the campaign in Givebutter, and set `GIVEBUTTER_ACCOUNT_
 src/
   components/   # Header, Footer, Givebutter
   layouts/      # Base layout (head, header, footer wrapper)
-  pages/        # index, our-story, how-it-works, apply, give, contact
+  pages/        # index, our-story, apply, give, contact (_how-it-works is hidden: files starting with _ are not published)
   styles/       # global.css
 public/         # CNAME, favicon, robots.txt — copied as-is to /
 .github/workflows/deploy.yml   # GH Pages deploy on push to main
