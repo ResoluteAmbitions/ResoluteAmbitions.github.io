@@ -4,12 +4,15 @@ import Photo from '../components/Photo.astro';
 ---
 <Base title="Our Story" description="The story behind Resolute Ambitions and why it was founded.">
   <section class="page-hero">
-    <div class="container">
-      <h1>Invest in the next generation of military leaders.</h1>
-      <p>Talented future military leaders should not have to mortgage their future to serve their country.</p>
-      <div class="actions actions-left">
-        <a href="/give" class="btn btn-give-light">Give</a>
+    <div class="container cols">
+      <div>
+        <h1>Invest in the next generation of military leaders.</h1>
+        <p>Talented future military leaders should not have to mortgage their future to serve their country.</p>
+        <div class="actions actions-left">
+          <a href="/give" class="btn btn-give-light">Give</a>
+        </div>
       </div>
+      <Photo src="/photos/250th-birthday.jpg" alt="Chris's classmates, in dress blues and black tie, at the Marine Corps' 250th birthday celebration in November 2025" hint="The class gathering for the Marine Corps' 250th birthday, November 2025" ratio="4 / 3" tone="blue" />
     </div>
   </section>
 
@@ -52,16 +55,6 @@ import Photo from '../components/Photo.astro';
   </section>
 
   {/* TODO(content): Cam Lewis's story goes here, same layout as Chris's. */}
-
-  <section class="block">
-    <div class="container cols">
-      <blockquote class="quote">
-        <p>“I got lucky. I would like to be somebody else's luck.”</p>
-        <cite>Chris Kennedy</cite>
-      </blockquote>
-      <Photo src="/photos/250th-birthday.jpg" alt="Chris's classmates, in dress blues and black tie, at the Marine Corps' 250th birthday celebration in November 2025" hint="The class gathering for the Marine Corps' 250th birthday, November 2025" ratio="4 / 3" tone="blue" />
-    </div>
-  </section>
 
   <section class="section">
     <div class="container">
