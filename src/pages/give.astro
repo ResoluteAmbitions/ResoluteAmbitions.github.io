@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Givebutter from '../components/Givebutter.astro';
+import CheckoutGuide from '../components/CheckoutGuide.astro';
 
 // Account ID: the acct value in Givebutter's script. Campaign code: the campaign's six-character code.
 // The form appears once both are set.
@@ -36,12 +37,15 @@ const givingReady = Boolean(GIVEBUTTER_ACCOUNT_ID && GIVEBUTTER_CAMPAIGN);
         </div>
       </div>
       <aside class:list={['donate-embed', givingReady && 'donate-embed-live']}>
+        {givingReady && <p class="checkout-link">Fees and tips are optional. <a href="#checkout">See how to turn them off</a></p>}
         <Givebutter campaign={givingReady ? GIVEBUTTER_CAMPAIGN : undefined} />
       </aside>
     </div>
   </section>
 
-  <section class="section section-alt" id="company-giving">
+  {givingReady && <CheckoutGuide />}
+
+  <section class="section" id="company-giving">
     <div class="container">
       <div class="section-head">
         <h2>Give through your company</h2>
@@ -79,7 +83,7 @@ const givingReady = Boolean(GIVEBUTTER_ACCOUNT_ID && GIVEBUTTER_CAMPAIGN);
     </div>
   </section>
 
-  <section class="section">
+  <section class="section section-alt">
     <div class="container">
       <div class="section-head">
         <h2>Foundations</h2>

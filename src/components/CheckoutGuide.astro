@@ -1,0 +1,41 @@
+---
+// Shows donors how to turn off the optional Givebutter tip and processing fee at checkout.
+// True only while "Optional donor tips" is on for the campaign in Givebutter: Givebutter then absorbs
+// any processing fee the donor doesn't cover. If that setting changes, update or remove this section.
+---
+<section class="section section-alt" id="checkout">
+  <div class="container checkout-guide">
+    <div>
+      <h2>Pay only your gift amount</h2>
+      <p>Our donation form runs on Givebutter, which makes its money from optional tips. Tips go to Givebutter, not to Resolute Ambitions. You can turn off both extra charges on the Summary screen before you pay.</p>
+      <ol class="numbered">
+        <li><strong>Uncheck the processing fee.</strong> If you don't see the checkbox, select the link next to the fee to show it.</li>
+        <li><strong>Set the tip to zero.</strong> Choose “Other” in the tip menu, then enter 0.</li>
+      </ol>
+      <p>When you give by card, bank transfer or PayPal, Givebutter absorbs the processing fee you don't cover, and we receive your full gift.</p>
+    </div>
+    <figure>
+      <div class="checkout-mock" role="img" aria-label="Example of the Summary screen with the processing fee box unchecked, the tip menu set to Other, and the tip amount set to 0.">
+        <p class="mock-title">Summary</p>
+        <p class="mock-amount">$100.00</p>
+        <div class="mock-row">
+          <span class="mock-box"></span>
+          <span>I'll cover the processing fee on my donation.</span>
+          <span class="mock-tag"><svg viewBox="0 0 40 16"><path d="M38 8H4M11 2 4 8l7 6" /></svg><b>1</b> Uncheck</span>
+        </div>
+        <div class="mock-tip">
+          <div class="mock-row">
+            <span class="mock-select">Other</span>
+            <span>Tip for Givebutter</span>
+            <span class="mock-tag"><svg viewBox="0 0 40 16"><path d="M38 8H4M11 2 4 8l7 6" /></svg><b>2</b> Choose Other</span>
+          </div>
+          <div class="mock-row">
+            <span class="mock-input"><i>−</i><span>$ 0</span><i>+</i></span>
+            <span class="mock-tag"><svg viewBox="0 0 40 16"><path d="M38 8H4M11 2 4 8l7 6" /></svg> Enter 0</span>
+          </div>
+        </div>
+      </div>
+      <figcaption>How it should look before you pay</figcaption>
+    </figure>
+  </div>
+</section>
