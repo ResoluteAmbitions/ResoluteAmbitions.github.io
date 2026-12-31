@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Givebutter from '../components/Givebutter.astro';
+import CheckoutGuide from '../components/CheckoutGuide.astro';
 
 // Account ID: the acct value in Givebutter's script. Campaign code: the campaign's six-character code.
 // The form appears once both are set.
@@ -34,6 +35,7 @@ const givingReady = Boolean(GIVEBUTTER_ACCOUNT_ID && GIVEBUTTER_CAMPAIGN);
         <div class="note">
           <p><strong>Tax-deductible.</strong> The IRS recognized Resolute Ambitions as tax-exempt under section 501(c)(3) on October 1, 2026 (EIN 42-3907799). Gifts are tax-deductible to the extent allowed by law. Please consult your tax advisor for guidance specific to your situation.</p>
         </div>
+        {givingReady && <CheckoutGuide />}
       </div>
       <aside class:list={['donate-embed', givingReady && 'donate-embed-live']}>
         <Givebutter campaign={givingReady ? GIVEBUTTER_CAMPAIGN : undefined} />

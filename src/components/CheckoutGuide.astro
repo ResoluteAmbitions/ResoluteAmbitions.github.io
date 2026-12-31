@@ -1,0 +1,24 @@
+---
+// Shows donors how to turn off the optional Givebutter tip and processing fee at checkout.
+// True only while "Optional donor tips" is on for the campaign in Givebutter: Givebutter then absorbs
+// any processing fee the donor doesn't cover. If that setting changes, update or remove this section.
+---
+<div class="checkout-guide">
+  <h3>Skip the tip and the fee. Really.</h3>
+  <p>Givebutter, which runs our donation form, will ask you to add a tip and cover a fee. You really don't have to, and we'd prefer you didn't. We get your whole gift either way.</p>
+  <figure>
+    <div class="checkout-mock" role="img" aria-label="Example checkout for a $1,000 gift: the processing fee box is unchecked, the Givebutter tip is set to Other, and the tip amount is 0.">
+      <p class="mock-amount">$1,000.00</p>
+      <div class="mock-row">
+        <span class="mock-box"></span>
+        <span>I'll cover the processing fee</span>
+        <span class="mock-tag"><svg viewBox="0 0 40 16"><path d="M38 8H4M11 2 4 8l7 6" /></svg> Uncheck</span>
+      </div>
+      <div class="mock-row">
+        <span class="mock-select">Other</span>
+        <span class="mock-input"><i>−</i><span>$ 0</span><i>+</i></span>
+        <span class="mock-tag"><svg viewBox="0 0 40 16"><path d="M38 8H4M11 2 4 8l7 6" /></svg> Set the tip to 0</span>
+      </div>
+    </div>
+  </figure>
+</div>
