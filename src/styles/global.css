@@ -142,6 +142,8 @@ a:hover { text-decoration-color: var(--green); text-decoration-thickness: 2px; }
 .hero { padding: 7rem 0 6.5rem; }
 .page-hero { padding: 5rem 0 4.5rem; text-align: left; }
 .hero h1, .page-hero h1 { color: var(--on, var(--paper)); max-width: 22ch; }
+/* A full sentence as the page heading */
+.page-hero h1.h1-sentence { font-size: clamp(1.5rem, 3.1vw, 2.4rem); line-height: 1.2; max-width: 32ch; margin-bottom: 0; }
 .hero h1 { margin-left: auto; margin-right: auto; }
 /* Home: dress-uniform navy and gold */
 .hero.hero-gold h1 { color: var(--gold); font-stretch: 110%; font-size: clamp(2.1rem, 4.4vw, 3.4rem); max-width: none; }
@@ -166,7 +168,7 @@ a:hover { text-decoration-color: var(--green); text-decoration-thickness: 2px; }
 .beats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 4rem; max-width: 60rem; margin: 0 auto; }
 .beats h3 { margin-bottom: 0.5rem; }
 .beats p { margin: 0; }
-.coda { font-family: var(--serif); font-style: italic; font-size: 1.3rem; line-height: 1.4; color: var(--navy); text-align: center; max-width: 34rem; margin: 3.5rem auto 0; }
+.coda { font-family: var(--serif); font-style: italic; font-size: 1.6rem; line-height: 1.35; color: var(--navy); text-align: center; text-wrap: balance; max-width: 38rem; margin: 2.5rem auto 0; }
 
 /* Sections */
 .section { padding: 5.5rem 0; }
