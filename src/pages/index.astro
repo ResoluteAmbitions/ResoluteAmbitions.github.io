@@ -10,7 +10,6 @@ import Photo from '../components/Photo.astro';
       <p>A commitment to service should never be a trade-off against the cost of education. Resolute Ambitions makes an elite education possible for our select future leaders.</p>
       <div class="actions">
         <a href="/give" class="btn btn-give-light">Give</a>
-        <a href="/how-it-works" class="btn btn-light">How it works</a>
         <a href="/apply" class="btn btn-light">Apply</a>
       </div>
     </div>
@@ -56,7 +55,7 @@ import Photo from '../components/Photo.astro';
     </div>
   </section>
 
-  {/* Who we serve block, in How It Works' color */}
+  {/* Who we serve block, in Apply's color */}
   <section class="block c-gold">
     <div class="container">
       <div class="section-head">
@@ -85,8 +84,20 @@ import Photo from '../components/Photo.astro';
         </div>
       </div>
       <div class="actions">
-        <a href="/how-it-works" class="btn">How it works</a>
-        <a href="/apply" class="btn btn-light">Apply</a>
+        <a href="/apply" class="btn">Apply</a>
+      </div>
+    </div>
+  </section>
+
+  {/* Our Story block, in Our Story's color */}
+  <section class="block c-navy">
+    <div class="container">
+      <blockquote class="quote">
+        <p>“I got lucky. I would like to be somebody else's luck.”</p>
+        <cite>Chris Kennedy, co-founder</cite>
+      </blockquote>
+      <div class="actions">
+        <a href="/our-story" class="btn">Read our story</a>
       </div>
     </div>
   </section>
@@ -126,16 +137,4 @@ import Photo from '../components/Photo.astro';
     </div>
   </section>
 
-  {/* Our Story block, in Our Story's color */}
-  <section class="block c-navy">
-    <div class="container">
-      <blockquote class="quote">
-        <p>“I got lucky. I would like to be somebody else's luck.”</p>
-        <cite>Chris Kennedy, co-founder</cite>
-      </blockquote>
-      <div class="actions">
-        <a href="/our-story" class="btn">Read our story</a>
-      </div>
-    </div>
-  </section>
 </Base>
