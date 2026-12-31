@@ -51,7 +51,7 @@ h1, h2, h3 {
   font-feature-settings: 'palt', 'pnum';
 }
 h1 { font-size: clamp(2.1rem, 4.6vw, 3.4rem); margin: 0 0 1.5rem; }
-h2, h1.h2 { font-size: clamp(1.55rem, 2.9vw, 2.15rem); margin: 0 0 1.25rem; }
+h2 { font-size: clamp(1.55rem, 2.9vw, 2.15rem); margin: 0 0 1.25rem; }
 h3 { font-size: 1.1rem; margin: 0 0 0.4rem; }
 
 p { margin: 0 0 1em; max-width: var(--measure); }
@@ -180,9 +180,7 @@ a:hover { text-decoration-color: var(--green); text-decoration-thickness: 2px; }
 .cols > * > :last-child { margin-bottom: 0; }
 .sticky { position: sticky; top: 7rem; }
 
-.story-give { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.75rem 1.25rem; margin-top: 1.75rem; }
-.story-give p { margin: 0; font-size: 1rem; }
-.section-head .byline, .section-head .story-give p { text-align: center; }
+.section-head .byline { text-align: center; }
 .story { max-width: var(--measure); margin: 0 auto; }
 .byline { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--slate); }
 
