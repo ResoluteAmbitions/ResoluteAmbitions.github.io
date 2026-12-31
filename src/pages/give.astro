@@ -8,16 +8,13 @@ const GIVEBUTTER_ACCOUNT_ID: string | undefined = 'rpvaBE4E78Fro8jS';
 const GIVEBUTTER_CAMPAIGN: string | undefined = '1PVY7V';
 const givingReady = Boolean(GIVEBUTTER_ACCOUNT_ID && GIVEBUTTER_CAMPAIGN);
 ---
-<Base color="red" title="Give" description="Every scholarship dollar goes straight to the school. Support scholarships for future U.S. military officers.">
+<Base color="red" title="Give" description="Support scholarships for future U.S. military officers.">
   {givingReady && (
     <script is:inline slot="head" async src={`https://widgets.givebutter.com/latest.umd.cjs?acct=${GIVEBUTTER_ACCOUNT_ID}&p=other`}></script>
   )}
   <section class="page-hero">
     <div class="container">
-      <h1>Every scholarship dollar goes straight to the school.</h1>
-      <p>
-        Resolute Ambitions closes the gap so that character, commitment and potential decide who leads, not money.
-      </p>
+      <h1 class="h1-sentence">Resolute Ambitions closes the gap so that character, commitment and potential decide who leads, not money.</h1>
     </div>
   </section>
 
@@ -32,7 +29,7 @@ const givingReady = Boolean(GIVEBUTTER_ACCOUNT_ID && GIVEBUTTER_CAMPAIGN);
           <li>Testing and certification fees</li>
         </ul>
         <p>
-          We verify enrollment and academic progress before every payment. Recipients are chosen by an independent selection committee, and the board is all volunteers.
+          Money goes directly to the school, never to the individual, and we verify enrollment and academic progress before every payment. Recipients are chosen by an independent selection committee, and the board is all volunteers.
         </p>
         <div class="note">
           <p><strong>Tax-deductible.</strong> The IRS recognized Resolute Ambitions as tax-exempt under section 501(c)(3) on October 1, 2026 (EIN 42-3907799). Gifts are tax-deductible to the extent allowed by law. Please consult your tax advisor for guidance specific to your situation.</p>
