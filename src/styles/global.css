@@ -282,16 +282,16 @@ ol.numbered strong { color: var(--navy); }
 .donate-embed-placeholder strong { display: block; font-family: var(--display); font-stretch: var(--display-width); font-weight: 800; text-transform: uppercase; color: var(--navy); font-size: 1.25rem; line-height: 1.15; margin-bottom: 0.75rem; }
 
 /* Checkout guide on the Give page */
-.checkout-guide { width: 100%; max-width: 440px; margin: 0 0 1rem; padding: 1rem 1.1rem 1.1rem; background: #fdf1ef; border: 2px solid var(--red); border-radius: 18px; }
-.checkout-guide h3 { color: var(--red); font-size: 1.0625rem; margin: 0 0 0.35rem; }
+.checkout-guide { max-width: var(--measure); margin: 1.75rem 0 0; padding: 1.1rem 1.25rem 1.25rem; background: var(--mist); border-radius: 14px; }
+.checkout-guide h3 { font-size: 1.0625rem; margin: 0 0 0.35rem; }
 .checkout-guide > p { margin: 0 0 0.8rem; font-size: 0.9375rem; line-height: 1.45; }
 .checkout-guide figure { margin: 0; container-type: inline-size; }
 .checkout-mock { display: grid; gap: 0.6rem; background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; padding: 0.8rem 0.9rem; font-size: 0.875rem; line-height: 1.4; }
 .checkout-mock p { margin: 0; }
 .checkout-mock .mock-amount { font-size: 1.125rem; font-weight: 700; }
 .mock-row { display: flex; align-items: center; flex-wrap: wrap; gap: 0.4rem 0.6rem; }
-.mock-box { flex: none; width: 1.25rem; height: 1.25rem; border: 2px solid var(--red); border-radius: 5px; }
-.mock-select, .mock-input { border: 2px solid var(--red); border-radius: 8px; background: var(--paper); }
+.mock-box { flex: none; width: 1.25rem; height: 1.25rem; border: 1.5px solid var(--slate); border-radius: 5px; }
+.mock-select, .mock-input { border: 1.5px solid var(--rule); border-radius: 8px; background: var(--paper); }
 .mock-select { padding: 0.3rem 0.8rem; }
 .mock-input { display: inline-flex; overflow: hidden; }
 .mock-input > * { padding: 0.35rem 0.8rem; font-style: normal; }
