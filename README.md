@@ -21,24 +21,17 @@ npm run preview  # serve built site locally
 
 ## Donations
 
-Donations are wired through a [Donorbox](https://donorbox.org) embed in `src/components/Donorbox.astro`, rendered on `/give`.
+Donations use a [Givebutter](https://givebutter.com) form widget in `src/components/Givebutter.astro`, rendered on `/give`.
 
-To activate live donations:
-
-1. Complete entity incorporation and obtain an EIN.
-2. Create a Donorbox account, verify the EIN, and create a campaign.
-3. Set the campaign slug in `src/pages/give.astro` (`DONORBOX_SLUG`).
-4. 501(c)(3) was approved October 1, 2026; the tax-deductibility note is in `src/pages/give.astro` and `src/pages/our-story.astro`.
-
-Until a campaign slug is set, the Give page renders a "coming soon" placeholder.
+To activate it, publish the campaign in Givebutter, copy the account ID and widget ID from its embed code, and set `GIVEBUTTER_ACCOUNT_ID` and `GIVEBUTTER_WIDGET_ID` in `src/pages/give.astro`. Until both are set, the Give page says online giving opens soon.
 
 ## Structure
 
 ```
 src/
-  components/   # Header, Footer, Donorbox
+  components/   # Header, Footer, Givebutter
   layouts/      # Base layout (head, header, footer wrapper)
-  pages/        # index, our-story, how-it-works, apply, give, for-schools-and-units, newsletter, contact
+  pages/        # index, our-story, how-it-works, apply, give, contact
   styles/       # global.css
 public/         # CNAME, favicon, robots.txt — copied as-is to /
 .github/workflows/deploy.yml   # GH Pages deploy on push to main

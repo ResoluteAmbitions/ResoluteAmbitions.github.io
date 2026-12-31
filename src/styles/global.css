@@ -180,6 +180,7 @@ a:hover { text-decoration-color: var(--green); text-decoration-thickness: 2px; }
 .cols > * > :last-child { margin-bottom: 0; }
 .sticky { position: sticky; top: 7rem; }
 
+.story { max-width: var(--measure); margin: 0 auto; }
 .byline { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--slate); }
 
 /* Star list, after the way scholars' values are often set */
