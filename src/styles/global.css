@@ -180,6 +180,9 @@ a:hover { text-decoration-color: var(--green); text-decoration-thickness: 2px; }
 .cols > * > :last-child { margin-bottom: 0; }
 .sticky { position: sticky; top: 7rem; }
 
+.story-give { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.75rem 1.25rem; margin-top: 1.75rem; }
+.story-give p { margin: 0; font-size: 1rem; }
+.section-head .byline, .section-head .story-give p { text-align: center; }
 .story { max-width: var(--measure); margin: 0 auto; }
 .byline { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--slate); }
 
