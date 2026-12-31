@@ -8,7 +8,7 @@ const GIVEBUTTER_ACCOUNT_ID: string | undefined = 'rpvaBE4E78Fro8jS';
 const GIVEBUTTER_CAMPAIGN: string | undefined = '1PVY7V';
 const givingReady = Boolean(GIVEBUTTER_ACCOUNT_ID && GIVEBUTTER_CAMPAIGN);
 ---
-<Base color="red" title="Give" description="Support scholarships for future U.S. military officers.">
+<Base color="red" title="Donate to Military Officer Scholarships" description="Support scholarships for future U.S. military officers. Give online, through your company, or with a foundation grant. Resolute Ambitions is a 501(c)(3), EIN 42-3907799.">
   {givingReady && (
     <script is:inline slot="head" async src={`https://widgets.givebutter.com/latest.umd.cjs?acct=${GIVEBUTTER_ACCOUNT_ID}&p=other`}></script>
   )}
