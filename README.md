@@ -6,9 +6,7 @@ Marketing site for Resolute Ambitions, a scholarship nonprofit for future U.S. m
 
 - [Astro](https://astro.build) — static-site generator, zero JS by default
 - Deployed to GitHub Pages via `.github/workflows/deploy.yml`
-- Currently serves at `https://staging.resoluteambitions.com/` as a pre-launch preview. The apex `resoluteambitions.com` is intentionally **not** pointing at the site yet; email routing on the domain is intact.
-- Indexing is suppressed three ways while in staging: `public/CNAME` is the staging subdomain, `public/robots.txt` is `Disallow: /`, and `src/layouts/Base.astro` injects `<meta name="robots" content="noindex, nofollow, noarchive">` on every page.
-- To launch on the apex later: (1) set `public/CNAME` to `resoluteambitions.com`, (2) in Cloudflare, add A records for the apex (185.199.108.153, .109.153, .110.153, .111.153) — optionally AAAA and a `www` CNAME to `resoluteambitions.github.io` — proxied, (3) `gh api -X PUT repos/ResoluteAmbitions/ResoluteAmbitions.github.io/pages -f cname=resoluteambitions.com`, (4) update `site:` in `astro.config.mjs`, `siteUrl` in `src/layouts/Base.astro`, and the sitemap URL in `public/robots.txt` to `resoluteambitions.com`, (5) remove the `<meta name="robots" ...>` line and switch `robots.txt` back to `Allow: /`. (Note: the staging subdomain will stop working since GH Pages allows one custom domain per repo.)
+- Serves at `https://resoluteambitions.com/`; `www` redirects to it. The domain is set in the repository's Pages settings, `public/CNAME`, `astro.config.mjs` and `src/layouts/Base.astro`.
 
 ## Develop
 

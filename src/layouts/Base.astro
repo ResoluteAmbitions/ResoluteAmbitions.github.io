@@ -16,7 +16,7 @@ const {
   description = 'Resolute Ambitions gives scholarships to future military officers so they don\'t start their service in debt.',
 } = Astro.props;
 
-const siteUrl = 'https://staging.resoluteambitions.com';
+const siteUrl = 'https://resoluteambitions.com';
 const canonical = new URL(Astro.url.pathname, siteUrl).toString();
 ---
 <!DOCTYPE html>
@@ -25,7 +25,6 @@ const canonical = new URL(Astro.url.pathname, siteUrl).toString();
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="generator" content={Astro.generator} />
-  <meta name="robots" content="noindex, nofollow, noarchive" />
   <title>{title} — Resolute Ambitions</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
