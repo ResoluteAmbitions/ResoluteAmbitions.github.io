@@ -1,43 +1,9 @@
 ---
-// Email signup, handled by Givebutter. Signups land in Givebutter > Contacts.
-// Create the forms in Givebutter (Settings > Developers > Widgets > Signup form),
-// then paste their widget IDs here. Nothing shows until an ID is set.
-const INLINE_ID: string | undefined = undefined;
-const POPUP_ID: string | undefined = undefined;
-
-export interface Props {
-  /** Also show the pop-up: once per visitor every 30 days, not on phones. */
-  popup?: boolean;
-}
-const { popup = false } = Astro.props;
-const popupId = popup ? POPUP_ID : undefined;
-const account = 'rpvaBE4E78Fro8jS';
+// Email signup form. Signups land in Givebutter > Contacts. Its text and look are set in
+// Givebutter (Settings > Developers > Widgets). Needs GivebutterScript on the page.
 ---
-{(INLINE_ID || popupId) && (
-  <script is:inline async src={`https://widgets.givebutter.com/latest.umd.cjs?acct=${account}&p=other`}></script>
-)}
-{INLINE_ID && (
-  <section class="section section-alt signup" id="updates">
-    <div class="container">
-      <givebutter-widget id={INLINE_ID}></givebutter-widget>
-    </div>
-  </section>
-)}
-{popupId && (
-  <script is:inline define:vars={{ popupId }}>
-    (() => {
-      const KEY = 'ra-signup-popup';
-      const WAIT = 30 * 24 * 60 * 60 * 1000;
-      if (!matchMedia('(min-width: 768px)').matches) return;
-      try {
-        if (Date.now() - Number(localStorage.getItem(KEY) || 0) < WAIT) return;
-      } catch { return; }
-      setTimeout(() => {
-        try { localStorage.setItem(KEY, String(Date.now())); } catch { return; }
-        const el = document.createElement('givebutter-widget');
-        el.id = popupId;
-        document.body.append(el);
-      }, 15000);
-    })();
-  </script>
-)}
+<section class="section section-alt signup" id="updates">
+  <div class="container">
+    <givebutter-widget id="pdVk34"></givebutter-widget>
+  </div>
+</section>

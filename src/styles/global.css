@@ -320,3 +320,6 @@ ol.numbered strong { color: var(--navy); }
 
 /* Email signup form */
 .signup givebutter-widget { display: block; max-width: 420px; margin: 0 auto; }
+
+/* Donate button that opens the form over the page */
+.give-widget { display: flex; justify-content: center; min-height: 3rem; margin-top: 2.5rem; }
