@@ -6,19 +6,31 @@
 <div class="checkout-guide">
   <h3>Skip the tip and the fee. Really.</h3>
   <p>Givebutter, which runs our donation form, will ask you to add a tip and cover a fee. You really don't have to, and we'd prefer you didn't. We get your whole gift either way.</p>
-  <figure>
-    <div class="checkout-mock" role="img" aria-label="Example checkout for a $1,000 gift: the processing fee box is unchecked, the Givebutter tip is set to Other, and the tip amount is 0.">
-      <p class="mock-amount">$1,000.00</p>
-      <div class="mock-row">
-        <span class="mock-box"></span>
-        <span>I'll cover the processing fee</span>
-        <span class="mock-tag"><svg viewBox="0 0 40 16"><path d="M38 8H4M11 2 4 8l7 6" /></svg> Uncheck</span>
+  <div class="mock-pair">
+    <figure>
+      <figcaption>What you'll see</figcaption>
+      <div class="checkout-mock" role="img" aria-label="Checkout for a $1,000 gift with a $30.18 processing fee and a 15% tip added. Select Change next to the fee, and use the arrows to move the tip from 15% to Other.">
+        <p class="mock-amount">$1,000.00</p>
+        <p>+ $30.18 processing fee <b class="mock-link">Change</b></p>
+        <p class="mock-tag mock-under"><svg viewBox="0 0 16 22"><path d="M8 20V3M2 9l6-6 6 6" /></svg> Tap</p>
+        <div class="mock-tip">
+          <span>An optional tip to Givebutter helps power free fundraising tools…</span>
+          <span class="mock-step"><svg viewBox="0 0 14 8"><path d="M1 7l6-6 6 6" /></svg>15%<svg viewBox="0 0 14 8"><path d="M1 1l6 6 6-6" /></svg></span>
+        </div>
+        <p class="mock-tag mock-right"><svg viewBox="0 0 16 22"><path d="M8 20V3M2 9l6-6 6 6" /></svg> Move to Other</p>
       </div>
-      <div class="mock-row">
-        <span class="mock-select">Other</span>
-        <span class="mock-input"><i>−</i><span>$ 0</span><i>+</i></span>
-        <span class="mock-tag"><svg viewBox="0 0 40 16"><path d="M38 8H4M11 2 4 8l7 6" /></svg> Set the tip to 0</span>
+    </figure>
+    <figure>
+      <figcaption>What it should look like</figcaption>
+      <div class="checkout-mock" role="img" aria-label="The same checkout with the processing fee box unchecked and crossed out, the tip set to Other, and the tip amount at 0.">
+        <p class="mock-amount">$1,000.00</p>
+        <p><s>+ $30.18 processing fee</s> <b class="mock-link">Done</b></p>
+        <p class="mock-check"><span class="mock-box"></span> I'll cover the fee <span class="mock-tag"><svg viewBox="0 0 30 16"><path d="M28 8H3M9 2 3 8l6 6" /></svg> Uncheck</span></p>
+        <div class="mock-tip">
+          <span class="mock-zero"><span class="mock-input"><i>−</i><span>$ 0.00</span><i>+</i></span> <span class="mock-tag"><svg viewBox="0 0 30 16"><path d="M28 8H3M9 2 3 8l6 6" /></svg> Zero</span></span>
+          <span class="mock-step"><svg viewBox="0 0 14 8"><path d="M1 7l6-6 6 6" /></svg>Other<svg viewBox="0 0 14 8"><path d="M1 1l6 6 6-6" /></svg></span>
+        </div>
       </div>
-    </div>
-  </figure>
+    </figure>
+  </div>
 </div>
