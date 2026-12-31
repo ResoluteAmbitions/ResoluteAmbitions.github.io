@@ -37,7 +37,7 @@ const givingReady = Boolean(GIVEBUTTER_ACCOUNT_ID && GIVEBUTTER_CAMPAIGN);
         </div>
       </div>
       <aside class:list={['donate-embed', givingReady && 'donate-embed-live']}>
-        {givingReady && <p class="checkout-link">Fees and tips are optional. <a href="#checkout">See how to turn them off</a></p>}
+        {givingReady && <div class="checkout-ask"><strong>Please skip the tip and the fee.</strong> You don't have to pay either one, and we'd rather you didn't. We still receive your full gift. <a href="#checkout">See how to turn them off</a></div>}
         <Givebutter campaign={givingReady ? GIVEBUTTER_CAMPAIGN : undefined} />
       </aside>
     </div>

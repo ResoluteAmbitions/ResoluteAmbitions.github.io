@@ -282,7 +282,8 @@ ol.numbered strong { color: var(--navy); }
 .donate-embed-placeholder strong { display: block; font-family: var(--display); font-stretch: var(--display-width); font-weight: 800; text-transform: uppercase; color: var(--navy); font-size: 1.25rem; line-height: 1.15; margin-bottom: 0.75rem; }
 
 /* Checkout guide on the Give page */
-.checkout-link { text-align: center; font-size: 0.9375rem; margin: 0 0 1rem; }
+.checkout-ask { width: 100%; max-width: 440px; border-left: 4px solid var(--red); background: var(--mist); padding: 1rem 1.25rem; margin: 0 0 1.25rem; font-size: 0.9688rem; line-height: 1.5; }
+.checkout-ask strong { display: block; color: var(--red); font-size: 1.125rem; margin-bottom: 0.25rem; }
 .checkout-guide { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
 .checkout-guide figure { margin: 0; container-type: inline-size; }
 .checkout-guide figcaption { text-align: center; color: var(--slate); font-size: 0.875rem; margin-top: 0.75rem; }
