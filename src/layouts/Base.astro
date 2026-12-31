@@ -17,7 +17,7 @@ const {
 } = Astro.props;
 
 const siteUrl = 'https://resoluteambitions.com';
-const canonical = new URL(Astro.url.pathname, siteUrl).toString();
+const canonical = new URL(Astro.url.pathname.replace(/\.html$/, ''), siteUrl).toString();
 ---
 <!DOCTYPE html>
 <html lang="en">
